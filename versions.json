@@ -4,15 +4,7 @@
     "v-appearancev2": {
       "version": "2.0.3",
       "updated": "2026-12-09",
-      "changes": [
-        "Fixed shirts, vests, coats, pants, boots and ponchos layering in the correct order, including when pieces are equipped, removed or toggled.",
-        "Fixed layered clothing appearing wrong for other players after outer pieces are changed.",
-        "Improved appearance sync for other players so it retries and corrects itself when a look drifts or loads late.",
-        "Fixed loose tattoos not syncing to other players when they are not part of a saved look.",
-        "Improved tattoo and face overlay handling so unchanged textures are reused instead of reapplied, reducing flicker.",
-        "Fixed texture leaks when a player's ped is removed while its appearance is still loading.",
-        "Appearance sync errors are"
-      ],
+      "changes": [],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-emotemenuv2": {
