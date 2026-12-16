@@ -33,9 +33,18 @@
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-multicharacterv2": {
-      "version": "2.0.0",
-      "updated": "2026-11-14",
-      "changes": [],
+      "version": "2.0.1",
+      "updated": "2026-12-16",
+      "changes": [
+        "Added a second appearance layer so hair and clothes bought in the jo_libs stores show on the preview characters on RSG and VORP.",
+        "Added murphy_creator as an appearance source, so its saved characters, clothes and hair show on the selection screen.",
+        "Added support for jo_libs and murphy_creator stored looks, which are read and shown on the selection screen when Shared.Appearance is 'auto'.",
+        "Added a height setting in cm, a whistle choice and a short arrival camera shot for characters that spawn without a selector.",
+        "Added a black screen from Play until the spawn selector opens, so characters no longer pop in at their old spot first.",
+        "Added clearer console messages on VORP that name the cause and the fix when vorp_core does not open the selection screen.",
+        "Improved hair, beard and tint restoration for characters with jo_libs or Bridge-saved items, and fixed hogtied and lassoed checks in the logout guard.",
+        "Changed the RSG character flow so a new character is announced to the server on creation and an existing one on load."
+      ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-spawnselectorv2": {
