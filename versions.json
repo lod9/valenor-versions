@@ -2,9 +2,16 @@
   "$comment": "Valenor Studio version feed, read by versionChecker.lua. Updated by Valenor Portal.",
   "resources": {
     "v-appearancev2": {
-      "version": "2.0.3",
-      "updated": "2026-12-09",
-      "changes": [],
+      "version": "2.0.4",
+      "updated": "2026-12-16",
+      "changes": [
+        "Fixed lower-body fit so pants, skirts, dresses, chaps and boots keep the correct leg shape when worn or toggled.",
+        "Fixed body shape and clothing not syncing correctly to other players.",
+        "Fixed clothing shown as not worn in the editor when it comes from another framework script.",
+        "Fixed outfit reapply leaving legs and body fit out of place after toggling outerwear.",
+        "Improved editor responsiveness by updating only the changed clothing or hair part instead of the whole tab.",
+        "Improved appearance loading with fewer redraws when applying outfits, overlays and tattoos."
+      ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-emotemenuv2": {
