@@ -15,13 +15,17 @@
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-emotemenuv2": {
-      "version": "2.0.1",
-      "updated": "2026-11-26",
+      "version": "2.1.0",
+      "updated": "2026-12-19",
       "changes": [
-        "Fixed addon emotes such as the gang signs and the pose packs not playing since 2.0.0.",
-        "(If some emotes still do not play after updating: close RedM fully and delete",
-        "%localappdata%\\RedM\\RedM.app\\data\\server-cache-priv on your PC. Then delete your server's cache folder and",
-        "restart the server.)"
+        "Added a Greet couple category with its own emote list.",
+        "Added a hand-holding couple emote where partners grip hands with visible arm and hand placement.",
+        "Added admin deletion of emotes from the emote menu, applied for everyone on the server and saved to the shared animations file.",
+        "Added a hold-to-confirm option for seat and lean prompts, so seats need a short press-and-hold to sit.",
+        "Added a visible marker on seats and benches to show where a player can sit.",
+        "Improved emote loops so they stop automatically when the player moves, mounts or enters a vehicle.",
+        "Improved seat detection with nearby-object caching and fewer scans, and fixed a seat placement error near railings.",
+        "Changed the sit and lean key from G to J and updated the Turkish translation."
       ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
