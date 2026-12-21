@@ -17,17 +17,14 @@
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-emotemenuv2": {
-      "version": "2.1.0",
-      "updated": "2026-12-19",
+      "version": "2.1.1",
+      "updated": "2026-12-21",
       "changes": [
-        "Added a Greet couple category with its own emote list.",
-        "Added a hand-holding couple emote where partners grip hands with visible arm and hand placement.",
-        "Added admin deletion of emotes from the emote menu, applied for everyone on the server and saved to the shared animations file.",
-        "Added a hold-to-confirm option for seat and lean prompts, so seats need a short press-and-hold to sit.",
-        "Added a visible marker on seats and benches to show where a player can sit.",
-        "Improved emote loops so they stop automatically when the player moves, mounts or enters a vehicle.",
-        "Improved seat detection with nearby-object caching and fewer scans, and fixed a seat placement error near railings.",
-        "Changed the sit and lean key from G to J and updated the Turkish translation."
+        "Added a \"Greet\" prompt that appears when you walk up to another player, opening a side list of greeting emotes to pick from.",
+        "Added the greet emote tab, configurable under Shared.Greet with options to turn it off, change its category, and adjust distance and marker height.",
+        "Changed seat and greet prompts so the closer target is offered when a free seat and a player are both nearby.",
+        "Fixed the cancel key sometimes starting an emote while a position or greet menu was open.",
+        "Added Turkish translations for the greet menu."
       ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
