@@ -58,20 +58,9 @@
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-stables": {
-      "version": "1.1.4",
+      "version": "1.1.5",
       "updated": "2026-12-24",
-      "changes": [
-        "Added horse drinking from water and troughs, with a drink prompt when the horse is near water or a trough.",
-        "Added grazing for horses, which can eat grass and hay near them and stops when you walk away.",
-        "Added a lead prompt to lead your horse on foot, with options to stop, drink or graze.",
-        "Added horse cargo, so hunted pelts can be stowed on the horse and taken back off.",
-        "Added pelt handling for saddlebags, so animal pelts are stored automatically.",
-        "Added animations for brushing, washing, ointment, feeding, injections, petting, hoof work and farrier, vet and repair visits.",
-        "Improved horse care so hunger and thirst build up gradually over time and dirt builds up at a steady rate.",
-        "Changed the wash action so it no longer needs a minimum dirt level and shows a notice when soap is missing.",
-        "Fixed horses staying in a lead or graze state after they are sent home or dismissed.",
-        "Added German, Arabic, Spanish, French, Italian, Portuguese, Romanian, Russian, Thai, Turkish and Ukrainian translations."
-      ],
+      "changes": [],
       "download": "https://portal.cfx.re/assets/granted-assets"
     }
   }
