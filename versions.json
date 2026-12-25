@@ -31,18 +31,9 @@
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-mails": {
-      "version": "1.0.2",
-      "updated": "2026-12-21",
-      "changes": [
-        "Added a Postal Courier job grade structure (Courier, Senior Courier, Postmaster) with the matching RSG job file in installation/rsg/jobs.txt.",
-        "Added a RSG job setup note: paste installation/rsg/jobs.txt into rsg-core/shared/jobs.lua so couriers keep the job when v-mails is stopped.",
-        "Added an outfit reload from v-appearancev2, vorp_character or rsg-appearance when no worn clothes were saved, so the uniform comes off cleanly after duty.",
-        "Fixed the courier job being reset to unemployed on RSG when v-mails was not running at login.",
-        "Fixed the letter reading animation so the paper is held in the right hand only, with the left arm free.",
-        "Fixed the reading animation leaving the player stuck in a secondary task after closing the letter.",
-        "Fixed the RSG job grades being added with an invalid grade set when the shared job configuration was incomplete.",
-        "Changed the reading animation to use a bone filter setting, Filter in shared/Reading.lua, where an empty value plays the full clip with both hands."
-      ],
+      "version": "1.0.3",
+      "updated": "2026-12-25",
+      "changes": [],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-multicharacterv2": {
