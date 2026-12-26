@@ -2,17 +2,19 @@
   "$comment": "Valenor Studio version feed, read by versionChecker.lua. Updated by Valenor Portal.",
   "resources": {
     "v-appearancev2": {
-      "version": "2.0.5",
-      "updated": "2026-12-19",
+      "version": "2.0.6",
+      "updated": "2026-12-26",
       "changes": [
-        "Added support for jo_hairdresser and jo_clothingstore on VORP: hair, beards and clothes bought there now show on the character list after a relog or revive, even with ClientSaves disabled.",
-        "Added Shared.Compat.ForeignClothes and the AddClothesOwner export, so a clothing resource can take over clothes; while it runs, our clothing stores, wardrobe and clothing gift are switched off.",
-        "Added a check that refreshes a player's look from the database after a foreign store purchase when it matches what was sent, and prints a console warning when a store needs ClientSaves = true.",
-        "Changed map blips and proximity prompts so clothing shops are hidden while another clothing resource is running.",
-        "Changed the admin clothing gift to report a notice instead of granting when another clothing resource is active.",
-        "Changed the wardrobe and clothing gift to stay closed while another clothing resource is active.",
-        "Changed the look to be re-dressed by the foreign clothing resource's event after every load, and our clothing is reapplied after an apply.",
-        "Added Turkish translation for the new clothing-store notice."
+        "Fixed clothing colors breaking after a relog, /rc, or leaving the tattoo parlour or clothing store.",
+        "Fixed outfits losing headwear and other pieces when worn again on VORP; outfits saved before this update need to be",
+        "saved once more.",
+        "Fixed outfits and looks not keeping the exact colors chosen in the preview.",
+        "Fixed tried-on tattoos staying on the body after pressing Cancel without paying.",
+        "Fixed tattoos landing on the wrong side of the arms and chest.",
+        "Added Shared.Tattoo.SwappedArms in game/shared/Tattoo.lua: servers using female_body_fix get the correct tattoo arm",
+        "automatically; add this option if you keep your old config.",
+        "Changed outfit saving: with unpaid pieces in the basket, players are now asked to buy them first.",
+        "Improved VORP notifications so they stay visible while a menu is open."
       ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
