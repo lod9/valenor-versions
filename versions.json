@@ -2,19 +2,17 @@
   "$comment": "Valenor Studio version feed, read by versionChecker.lua. Updated by Valenor Portal.",
   "resources": {
     "v-appearancev2": {
-      "version": "2.0.6",
-      "updated": "2026-12-26",
+      "version": "2.0.7",
+      "updated": "2026-12-27",
       "changes": [
-        "Fixed clothing colors breaking after a relog, /rc, or leaving the tattoo parlour or clothing store.",
-        "Fixed outfits losing headwear and other pieces when worn again on VORP; outfits saved before this update need to be",
-        "saved once more.",
-        "Fixed outfits and looks not keeping the exact colors chosen in the preview.",
-        "Fixed tried-on tattoos staying on the body after pressing Cancel without paying.",
-        "Fixed tattoos landing on the wrong side of the arms and chest.",
-        "Added Shared.Tattoo.SwappedArms in game/shared/Tattoo.lua: servers using female_body_fix get the correct tattoo arm",
-        "automatically; add this option if you keep your old config.",
-        "Changed outfit saving: with unpaid pieces in the basket, players are now asked to buy them first.",
-        "Improved VORP notifications so they stay visible while a menu is open."
+        "Added /undress, /dress and /toggleall to take all clothing off, put it back on, or do both with one command.",
+        "Added /sleeve, /sleeves, /sleeves2 and /collar to roll up shirt sleeves and open the collar, with /sleeves2 doing both.",
+        "Added /bandana and /bandanaon to pull the bandana over the face and back down, and /tuck to tuck trousers into boots.",
+        "Added /tie, /bow, /headwear, /ccoat, /ringsL, /ringsR and /suspender as command names for the matching clothing pieces.",
+        "Changed the gown command from /dress to /dresses, so /dress now puts all clothing back on.",
+        "Fixed clothing toggles sometimes losing worn pieces or their colours after a look is applied or synced.",
+        "Fixed the clothing toggle commands failing silently when a menu or tattoo editor is open.",
+        "Added Turkish translation."
       ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
