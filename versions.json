@@ -48,19 +48,11 @@
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-stables": {
-      "version": "1.1.7",
-      "updated": "2026-12-27",
+      "version": "1.1.8",
+      "updated": "2026-12-28",
       "changes": [
-        "Added a horse call that brings your horse to you, with the horse walking to you and stopping at a short distance.",
-        "Added a wagon call that drives the wagon to you on the road, retrying other routes if it gets stuck.",
-        "Added follow mode for wagons, so the wagon keeps following you when you move away.",
-        "Improved horse follow mode so the horse keeps pace with you and stops when you do.",
-        "Improved horse behaviour so it stops wandering off after grazing or drinking and stays where you left it.",
-        "Improved the spawn and despawn of wagons and horses so they appear and disappear out of sight of players.",
-        "Added mounted brushing, so you can brush your horse while riding it, bound to a key you can change.",
-        "Added a fix so horses no longer panic and run off while mounted, and wagons and horses return home more reliably.",
-        "Fixed skinned animal bodies and pelts so they stay stowable and carry correctly on the wagon.",
-        "Added translations for 11 languages."
+        "Added unhitching, which leaves the wagon parked and walks the horse away from it. The parked wagon remains until it is hitched again or the parking time runs out (set by Config.Wagon.ParkedMinutes, de",
+        "Added hitching a"
       ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     }
