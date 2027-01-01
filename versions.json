@@ -11,6 +11,21 @@
       ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
+    "v-chat": {
+      "version": "2.0.0",
+      "updated": "2027-01-01",
+      "changes": [
+        "Redesigned the whole chat, with smoother animations and a new settings panel.",
+        "Added /try with matching character animations and a success or failed result above the head.",
+        "Added /advert, /shout, /telegram, /r, /rps, /dice, /coinflip and /random.",
+        "Added separate group channels for sheriffs, doctors and staff, each with its own tab.",
+        "Added real dice and coin props that are thrown and land on the result, no item needed.",
+        "Added a switch for chat sounds and a switch to turn off each command in the settings files.",
+        "Improved the language setting: the chat now follows \"sets locale\" in server.cfg.",
+        "Fixed chat hooks of other scripts not working and typing dots staying above players who walked away."
+      ],
+      "download": "https://portal.cfx.re/assets/granted-assets"
+    },
     "v-emotemenuv2": {
       "version": "2.1.3",
       "updated": "2026-12-26",
