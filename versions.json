@@ -2,16 +2,12 @@
   "$comment": "Valenor Studio version feed, read by versionChecker.lua. Updated by Valenor Portal.",
   "resources": {
     "v-appearancev2": {
-      "version": "2.0.8",
-      "updated": "2026-12-28",
+      "version": "2.0.9",
+      "updated": "2027-01-01",
       "changes": [
-        "Fixed hats and eyewear being removed or hidden when a mask is put on or taken off.",
-        "Fixed hats and eyewear disappearing after a character is refreshed or settled.",
-        "Fixed outfit tints not applying to hats and eyewear that are worn without a shop item.",
-        "Fixed hats and eyewear being hidden or reappearing incorrectly during appearance sync.",
-        "Fixed removed headgear sometimes staying on the character after a sync.",
-        "Improved how hat and eyewear shapes and states are kept when the character is changed.",
-        "Added support for more hat and eyewear models with their correct looks and shape states."
+        "Fixed face make-up and tattoos disappearing from characters after a while, especially when several players are nearby.",
+        "Added automatic repair that restores face shape, expressions and make-up when they drift from the saved look.",
+        "Improved how tattoos, height, custom eyes and teeth are shown on nearby players"
       ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
