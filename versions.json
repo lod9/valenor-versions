@@ -44,11 +44,15 @@
       "download": "https://portal.cfx.re/assets/granted-assets"
     },
     "v-stables": {
-      "version": "1.1.8",
-      "updated": "2026-12-28",
+      "version": "1.1.9",
+      "updated": "2027-01-01",
       "changes": [
-        "Added unhitching, which leaves the wagon parked and walks the horse away from it. The parked wagon remains until it is hitched again or the parking time runs out (set by Config.Wagon.ParkedMinutes, de",
-        "Added hitching a"
+        "Improved wagon spawning so wagons and their horse teams appear on nearby roads.",
+        "Fixed wagon teams not harnessing correctly when a wagon spawns, with horses placed back at the wagon if they slip out of position.",
+        "Improved calling a horse or wagon so it follows roads to reach the player.",
+        "Fixed wagons getting stuck while being called or sent home by trying different driving modes.",
+        "Improved sending a wagon home so it drives away along a road before it despawns.",
+        "Updated translations for 11 languages."
       ],
       "download": "https://portal.cfx.re/assets/granted-assets"
     }
